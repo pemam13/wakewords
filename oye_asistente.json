@@ -2,17 +2,15 @@
   "type": "micro",
   "wake_word": "oye asistente",
   "author": "Custom",
-  "website": "",
+  "website": "https://esphome.io",
   "model": "oye_asistente.tflite",
-  "trained_languages": [
-    "es"
-  ],
+  "trained_languages": ["es"],
   "version": 2,
   "micro": {
     "probability_cutoff": 0.95,
     "sliding_window_size": 5,
     "feature_step_size": 10,
     "tensor_arena_size": 30000,
-    "minimum_esphome_version": "2024.7"
+    "minimum_esphome_version": "2024.7.0"
   }
 }
